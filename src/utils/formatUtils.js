@@ -1,3 +1,4 @@
+import dayjs from 'dayjs';
 import { snakeCase, camelCase } from 'lodash';
 
 // doesn't format nested keys
@@ -26,4 +27,8 @@ export function convertKeysToCamelCase(obj) {
     return obj;
   }
   return newObj;
+}
+
+export function formatUtcTimestamp(value, format) {
+  return value ? dayjs.unix(value).format(format) : null;
 }

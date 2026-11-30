@@ -1,0 +1,266 @@
+$redTheme: #770202;
+$yellowTheme: #d4b000;
+$greenTheme: #084017;
+$blueTheme: #11334e;
+$blackTheme: #000000;
+
+$theme-colors: (
+  'redTheme': $redTheme,
+  'yellowTheme': $yellowTheme,
+  'greenTheme': $greenTheme,
+  'blueTheme': $blueTheme,
+  'blackTheme': $blackTheme,
+);
+
+@mixin background-color($color-name) {
+  background-color: map-get($theme-colors, $color-name);
+}
+
+@mixin border-color($color-name) {
+  border: 1px solid map-get($theme-colors, $color-name);
+}
+
+@function hex-to-rgba($hex, $opacity) {
+  $r: red($hex);
+  $g: green($hex);
+  $b: blue($hex);
+  @return rgba($r, $g, $b, $opacity);
+}
+
+@mixin background-color-with-opacity($color-name) {
+  $color: map-get($theme-colors, $color-name);
+  background-color: hex-to-rgba($color, 0.1);
+}
+
+@mixin tab-border-color($color-name) {
+  $color: map-get($theme-colors, $color-name);
+  border-bottom: solid $color;
+}
+
+@mixin text-color($color-name) {
+  color: map-get($theme-colors, $color-name);
+}
+
+@mixin timeline-pill($color-name) {
+  outline: 2px solid map-get($theme-colors, $color-name);
+}
+
+@mixin timeline-connector($color-name) {
+  background: repeating-linear-gradient(
+    to bottom,
+    hex-to-rgba(map-get($theme-colors, $color-name), 0.4),
+    hex-to-rgba(map-get($theme-colors, $color-name), 0.4) 4px,
+    transparent 4px,
+    transparent 8px
+  );
+}
+
+@each $name in map-keys($theme-colors) {
+  .theme-background-#{$name} {
+    @include background-color($name);
+  }
+  .theme-pill-active-#{$name} {
+    @include background-color-with-opacity($name);
+    @include text-color($name);
+    @include border-color($name);
+    cursor: pointer;
+    padding: 2px 6px 2px 6px;
+    border-radius: 4px;
+  }
+
+  .theme-today-overlay-#{$name} {
+    @include background-color-with-opacity($name);
+    @include border-color($name);
+  }
+  .theme-setting-overlay-#{$name} {
+    @include background-color-with-opacity($name);
+    @include text-color($name);
+  }
+  .theme-settingV2-overlay-#{$name} {
+    background-color: hex-to-rgba(map-get($theme-colors, $name), 0.05);
+    @include text-color($name);
+  }
+  .theme-setting-overlay-hover-#{$name}:hover {
+    background-color: hex-to-rgba(map-get($theme-colors, $name), 0.05);
+    @include text-color($name);
+  }
+  .theme-border-hover-#{$name} {
+    &:hover {
+      border: 2px solid map-get($theme-colors, $name);
+    }
+  }
+
+  .theme-accordian-title-#{$name} {
+    @include background-color-with-opacity($name);
+    @include text-color($name);
+    padding: 10px 20px;
+  }
+
+  .theme-border-color-#{$name} {
+    @include border-color($name);
+  }
+
+  .theme-sidebar-selection-button-#{$name} .active .sidebar-button {
+    @include background-color($name);
+    color: #ffffff;
+  }
+
+  .theme-tab-active-#{$name} {
+    @include tab-border-color($name);
+    @include text-color($name);
+    cursor: pointer;
+    padding-left: 14px;
+    padding-right: 14px;
+    padding-bottom: 4px;
+    white-space: nowrap;
+  }
+
+  .theme-timeline-progress-#{$name} {
+    line-height: 1.2;
+    position: relative;
+    display: flex;
+    align-items: center;
+    height: 100%;
+
+    &::before {
+      content: '';
+      height: 7px;
+      width: 8px;
+      background-color: #ffffff;
+      @include timeline-pill($name);
+      border-radius: 50%;
+      z-index: 1;
+    }
+
+    &::after {
+      content: '';
+      position: absolute;
+      width: 1px;
+      left: 3px;
+      display: block;
+      @include timeline-connector($name);
+      height: 100%;
+    }
+  }
+
+  .theme-scrollable-container-#{$name} {
+    overflow: auto;
+    &::-webkit-scrollbar-thumb {
+      @include background-color($name);
+      border-radius: 4px;
+    }
+    &::-webkit-scrollbar {
+      height: 4px;
+      width: 4px;
+    }
+    &::-webkit-scrollbar-track {
+      background: transparent;
+    }
+  }
+
+  .vehicle-tracking-theme-scrollable-container-#{$name} {
+    overflow: auto;
+    z-index: 1;
+    &::-webkit-scrollbar-thumb {
+      @include background-color($name);
+      border-radius: 4px;
+    }
+    &::-webkit-scrollbar {
+      height: 4px;
+      width: 4px;
+    }
+    &::-webkit-scrollbar-track {
+      background: transparent;
+    }
+  }
+
+  .theme-horizontal-scrollable-container-#{$name} {
+    overflow-y: hidden;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    &::-webkit-scrollbar-thumb {
+      @include background-color($name);
+      border-radius: 4px;
+    }
+    &::-webkit-scrollbar {
+      height: 2px;
+    }
+    &::-webkit-scrollbar-track {
+      background: transparent;
+    }
+  }
+
+  .theme-vertical-scrollable-container-#{$name} {
+    overflow-y: auto;
+    overflow-x: hidden;
+    &::-webkit-scrollbar-thumb {
+      @include background-color($name);
+      border-radius: 4px;
+    }
+    &::-webkit-scrollbar {
+      width: 2px;
+    }
+    &::-webkit-scrollbar-track {
+      background: transparent;
+    }
+  }
+
+  .theme-text-#{$name} {
+    @include text-color($name);
+  }
+  .theme-tab-background-color-#{$name} {
+    @include background-color-with-opacity($name);
+    border-radius: 4px;
+    padding: 12px;
+  }
+
+  .status-pill-#{$name} {
+    @include background-color-with-opacity($name);
+    @include text-color($name);
+    @include border-color($name);
+    padding: 2px 6px;
+    border-radius: 4px;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: min-content;
+  }
+
+  .theme-text-color-#{$name} {
+    @include text-color($name);
+  }
+
+  .theme-report-header-#{$name} {
+    @include background-color-with-opacity($name);
+  }
+
+  .theme-pill-container-#{$name} {
+    @include background-color-with-opacity($name);
+  }
+  .theme-pill-container-#{$name} {
+    @include background-color-with-opacity($name);
+  }
+}
+
+$email-colors: (
+  #ff6b6b,
+  #6bcb77,
+  #4d96ff,
+  #ffd93d,
+  #9d4edd,
+  #00b8a9,
+  #f76c6c,
+  #ff8c42,
+  #5d9cec,
+  #3d348b
+);
+
+@for $i from 1 through length($email-colors) {
+  .sender-color-#{$i} {
+    background-color: nth($email-colors, $i);
+    color: #fff;
+  }
+}

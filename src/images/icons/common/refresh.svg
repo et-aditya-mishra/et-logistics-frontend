@@ -1,0 +1,16 @@
+
+    <svg
+      width='21px'
+      height='21px'
+      viewBox="0 0 24 24"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M2.77881 7.83486C3.31134 6.47222 4.09732 5.24643 5.07535 4.22183C6.97548 2.23122 9.60049 1 12.5 1C18.299 1 23 5.92487 23 12C23 18.0751 18.299 23 12.5 23C8.10806 23 4.34593 20.1751 2.77881 16.1651M2.77881 7.83486L1 3.61905M2.77881 7.83486H8.00001"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+    </svg>

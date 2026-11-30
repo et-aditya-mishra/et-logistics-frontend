@@ -1,0 +1,89 @@
+.avatar-padding {
+  padding: 5px 10px 5px 5px;
+}
+
+.sidebar-header {
+  flex-flow: row-reverse;
+}
+
+.navlink-button {
+  text-decoration: none;
+  color: #252525;
+}
+
+.sidebar-button svg {
+  font-size: 20px;
+}
+
+.sidebar-button:hover {
+  background: #dad8d8;
+  color: #3c3c3c;
+}
+
+.account-pop-over-icon-button {
+  height: 35px;
+  width: 35px;
+}
+
+.account-pop-over-icon::before {
+  z-index: 1;
+  content: '';
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  position: absolute;
+}
+
+.popover-menu-item a {
+  color: black;
+  text-decoration: none;
+}
+
+li.popover-menu-item {
+  margin: 5px;
+  padding: 12px;
+  min-width: 150px;
+  font-size: 12px;
+}
+
+.sidebar-selection-button {
+  text-decoration: none;
+  padding: 4px 0px;
+  width: 60px;
+}
+.sidebar-selection-button .active,
+.sidebar-selection-button .unactive {
+  text-decoration: none;
+}
+
+.popover-logout {
+  border: 1px solid #dbdbdb;
+  border-radius: 4px;
+  padding: 4px 8px;
+  margin-top: 8px;
+  pointer-events: auto;
+  width: 60px;
+  background-color: transparent;
+}
+
+.popover-logout:hover {
+  color: red;
+}
+
+.popover-user-data {
+  width: 100%;
+  white-space: normal;
+}
+
+.popover-welcome {
+  margin-top: 2px;
+  color: #11334e;
+}
+
+.popover-email-phone {
+  color: #9f9f9f;
+}
+
+.main-sidebar-width {
+  width: 70px;
+}

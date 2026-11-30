@@ -14,4 +14,5 @@ export default {
   api_url: apiUrl,
   test_url: testUrl,
   test_2_url: testUrl2,
+  app_label_id: 4,
 };

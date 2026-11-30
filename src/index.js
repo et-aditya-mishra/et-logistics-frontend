@@ -5,6 +5,9 @@ import App from 'src/App';
 import store from 'src/redux/store';
 import { Provider } from 'react-redux';
 import 'bootstrap/dist/css/bootstrap.min.css';
+import 'src/style/global.css';
+import 'src/style/font.css';
+import 'src/style/theme.scss';
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <div className="main">
