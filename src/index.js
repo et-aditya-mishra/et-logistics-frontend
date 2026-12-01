@@ -8,11 +8,14 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 import 'src/style/global.css';
 import 'src/style/font.css';
 import 'src/style/theme.scss';
+import { FontSizeProvider } from 'src/components/FontSizeContext';
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <div className="main">
     <Provider store={store}>
-      <App />
+      <FontSizeProvider>
+        <App />
+      </FontSizeProvider>
     </Provider>
   </div>,
 );

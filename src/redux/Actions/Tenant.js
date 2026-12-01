@@ -1,5 +1,8 @@
-import { getTenantConfigurationsApi } from 'src/api/tenant';
-import { GET_TENANT_CONFIGURATIONS } from 'src/redux/Actions/Type';
+import { getProfilesApi, getTenantConfigurationsApi } from 'src/api/tenant';
+import {
+  GET_PROFILES,
+  GET_TENANT_CONFIGURATIONS,
+} from 'src/redux/Actions/Type';
 
 export const getTenantConfigurations =
   (tenantId, tenantOrganisationId, appLabelId) => (dispatch) =>
@@ -11,3 +14,12 @@ export const getTenantConfigurations =
         });
       },
     );
+
+export const getProfiles = (tenantId, searchTerm) => (dispatch) =>
+  getProfilesApi(tenantId, searchTerm).then((data) => {
+    dispatch({
+      type: GET_PROFILES,
+      payload: data,
+    });
+    return Promise.resolve(data);
+  });

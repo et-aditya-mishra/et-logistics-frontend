@@ -1,0 +1,130 @@
+.expand-on-hover-wrapper {
+  transition: max-height 0.6s ease;
+  overflow: hidden;
+}
+
+.expand-on-hover-content {
+  opacity: 0;
+  max-height: 0;
+  transform: translateY(-10px);
+  transition:
+    max-height 0.6s ease,
+    transform 0.6s ease;
+}
+.expand-on-hover-wrapper.expanded .expand-on-hover-content {
+  opacity: 1;
+  max-height: 100%;
+  transform: translateY(0);
+}
+
+.quality-check-logs-table {
+  border: 1px solid #dbdbdb;
+  border-radius: 4px;
+}
+
+.quality-check-logs-header {
+  background-color: #9f9f9f1e;
+  padding: 8px 16px;
+}
+.quality-check-logs-sub-header {
+  background-color: #9f9f9f1e;
+  padding: 8px 16px;
+}
+.quality-check-logs-line-item {
+  padding: 8px 16px;
+  flex-wrap: nowrap;
+}
+
+.quality-check-logs-line-item--grid {
+  display: grid;
+  grid-template-columns: minmax(250px, 1fr) minmax(250px, auto) minmax(
+      100px,
+      auto
+    ) minmax(80px, auto);
+  gap: 16px;
+  align-items: center;
+  padding: 8px 16px;
+}
+
+.pill {
+  border: none;
+  border-radius: 4px;
+  padding: 4px 8px;
+}
+
+.pill--success {
+  background: #0e9a2523;
+  color: #0e9a26;
+}
+.pill--reject {
+  background: #e7322f23;
+  color: #e7332f;
+}
+.pill--pending {
+  background: #fffcc4;
+  color: #f88f14;
+}
+.pill--reject-button {
+  background: #e7322f23;
+  color: #e7332f;
+  cursor: pointer;
+}
+.pill--disable-button {
+  background: #dbdbdb;
+  color: #737373;
+  cursor: not-allowed;
+}
+
+.create-quality-check-log-link {
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.create-quality-check-log {
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 6px 12px;
+}
+
+.create-quality-check-log-disable {
+  background-color: #dbdbdb;
+  border-radius: 4px;
+  padding: 4px 12px;
+  border: none;
+}
+
+.view-quality-check-log-button {
+  background-color: transparent;
+  border: none;
+}
+/* Quality Check Review Styles */
+.quality-check-review-info-box {
+  background-color: #e3f2fd;
+  border: 1px solid #bbdefb;
+  border-radius: 4px;
+  padding: 12px 16px;
+  width: 100%;
+}
+
+.quality-check-review-info-box .text-info {
+  color: #1976d2;
+}
+
+.quality-check-review-rejection-input {
+  width: 80px;
+  font-size: 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 4px 8px;
+  text-align: center;
+}
+
+.quality-check-review-rejection-input:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
