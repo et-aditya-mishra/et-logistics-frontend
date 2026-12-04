@@ -1,0 +1,228 @@
+.invoice-capture-container {
+  position: relative;
+  width: 100%;
+}
+
+/* Empty state container */
+.invoice-empty-state-container {
+  flex-direction: column;
+  min-height: 50%;
+  overflow-y: auto;
+  padding: 20px 0;
+}
+
+.upload-icon-size-sm {
+  width: 36px;
+  height: 36px;
+}
+
+/* Or divider between drag-drop and take photo */
+.upload-divider-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 15px 0;
+}
+
+.upload-divider-line {
+  flex: 1;
+  height: 1px;
+  background-color: #dbdbdb;
+}
+
+.upload-divider-text {
+  white-space: nowrap;
+}
+
+/* Take Photo button */
+.take-photo-btn {
+  border: none;
+  border-radius: 4px;
+  padding: 8px 24px;
+  color: #ffffff;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.take-photo-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.margin-top-10 {
+  margin-top: 10px;
+}
+
+.upload-actions-bar {
+  display: flex;
+  justify-content: flex-end;
+  column-gap: 10px;
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid #dbdbdb;
+}
+
+/* File upload drag-drop area */
+.file-upload-tab {
+  padding: 4vh 4vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.file-upload-container {
+  border-radius: 4px;
+  border: 1px dashed #dbdbdb;
+  padding: 5% 10%;
+  transition: background-color 0.3s ease;
+  cursor: pointer;
+  max-width: 500px;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .file-upload-container {
+    padding: 10% 16%;
+    max-width: 100%;
+  }
+}
+
+.file-upload-container.drag-over {
+  background-color: #f2f2f2;
+}
+
+/* File thumbnails */
+.invoice-thumbnails-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.invoice-thumbnail-item {
+  position: relative;
+  width: 60px;
+  height: 60px;
+  overflow: hidden;
+  border-radius: 4px;
+}
+
+.invoice-thumbnail-image {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+}
+
+.invoice-thumbnail-remove-btn {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: none;
+  background-color: #dc3545;
+  cursor: pointer;
+  padding: 0;
+}
+
+.invoice-thumbnail-remove-btn::before,
+.invoice-thumbnail-remove-btn::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 10px;
+  height: 1px;
+  background-color: #fff;
+  border-radius: 1px;
+}
+
+.invoice-thumbnail-remove-btn::before {
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.invoice-thumbnail-remove-btn::after {
+  transform: translate(-50%, -50%) rotate(-45deg);
+}
+
+/* Drag and drop overlay */
+.drag-drop-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 123, 255, 0.1);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  pointer-events: none;
+}
+
+.drag-drop-overlay.active {
+  border: 2px dashed;
+}
+
+.drag-drop-icon {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+/* Capture methods container */
+.capture-methods-container {
+  position: relative;
+  padding: 20px;
+  border-radius: 8px;
+  border: 2px dashed transparent;
+  background-color: transparent;
+  transition: all 0.2s ease-in-out;
+}
+
+.capture-methods-container.dragging {
+  border: 2px dashed;
+  background-color: rgba(0, 123, 255, 0.05);
+}
+
+.capture-methods-center-text {
+  margin-top: 15px;
+}
+
+.capture-methods-upload-actions {
+  margin-top: 15px;
+  justify-content: flex-end;
+}
+
+/* Hidden elements */
+.invoice-hidden {
+  display: none;
+}
+
+/* ==== InvoiceTab Component ==== */
+.invoice-tab {
+  height: 100%;
+}
+
+/* ==== InvoiceUploadModal Component ==== */
+.invoice-upload-modal-body {
+  padding: 20px;
+}
+
+/* ==== AI Suggestion Sticker ==== */
+.ai-suggestion-sticker {
+  padding: 2px 8px;
+  background-color: #f0f0f0;
+  width: fit-content;
+  border-radius: 0 0 4px 0;
+}
+
+.suggested-card-style {
+  border: 1px solid #dbdbdb;
+  border-radius: 4px;
+  overflow: hidden;
+}

@@ -1,0 +1,152 @@
+/* Text */
+.document-flow-tab .text-md-outfit {
+  font-size: var(--font-size-md);
+  font-family: 'Outfit', sans-serif;
+  color: #383838;
+}
+
+.document-flow-tab .text-sm-outfit {
+  font-size: var(--font-size-sm);
+  font-family: 'Outfit', sans-serif;
+  color: #383838;
+}
+
+.document-flow-tab .text-medium-bold {
+  font-weight: 500;
+}
+
+.document-flow-tab .secondary-text-grey {
+  color: #797979;
+}
+
+.document-flow-tab .text-blue {
+  color: #2f91e7;
+}
+
+.document-flow-tab .link-hover-underline {
+  text-decoration: none;
+}
+
+.document-flow-tab .link-hover-underline:hover {
+  text-decoration: underline;
+}
+
+.document-flow-tab .br-top-4 {
+  border-top-left-radius: 4px;
+  border-top-right-radius: 4px;
+}
+
+/* Section header icon */
+.document-flow-tab .icon-size-sidebar {
+  height: 27px;
+  width: 27px;
+}
+
+.document-flow-tab .order-detail-icon {
+  border: 1px solid #dbdbdb;
+  border-radius: 4px;
+  padding: 4px;
+}
+
+.document-flow-tab .theme-card-header-redTheme {
+  background-color: rgba(142, 15, 15, 0.1);
+}
+
+.document-flow-tab .theme-card-header-yellowTheme {
+  background-color: rgba(198, 179, 12, 0.1);
+}
+
+.document-flow-tab .theme-card-header-greenTheme {
+  background-color: rgba(17, 78, 34, 0.1);
+}
+
+.document-flow-tab .theme-card-header-blueTheme {
+  background-color: rgba(17, 51, 78, 0.1);
+}
+
+.document-flow-tab .theme-card-header-blackTheme {
+  background-color: rgba(0, 0, 0, 0.1);
+}
+
+/* Table */
+.document-flow-tab .order-breakdown-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.document-flow-tab .order-breakdown-table th,
+.document-flow-tab .order-breakdown-table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #dbdbdb;
+  text-align: left;
+}
+
+.document-flow-tab .order-breakdown-table tbody tr td:last-child {
+  border-right: 1px solid #dbdbdb;
+}
+
+.document-flow-tab .order-breakdown-table tbody tr td:first-child {
+  border-left: 1px solid #dbdbdb;
+}
+
+.document-flow-tab .order-breakdown-table-header {
+  border: 1px solid #dbdbdb;
+  border-radius: 4px 4px 0 0;
+  background-color: #9f9f9f1a;
+}
+
+.document-flow-tab .order-breakdown-table-header th {
+  font-weight: 400;
+  border-top: 1px solid #dbdbdb;
+  border-bottom: 1px solid #dbdbdb;
+}
+
+.document-flow-tab .order-breakdown-table-header th:first-child {
+  border-left: 1px solid #dbdbdb;
+  border-top-left-radius: 4px;
+}
+
+.document-flow-tab .order-breakdown-table-header th:last-child {
+  border-right: 1px solid #dbdbdb;
+  border-top-right-radius: 4px;
+}
+
+.document-flow-tab .order-breakdown-row {
+  border-left: 1px solid #dbdbdb;
+  border-right: 1px solid #dbdbdb;
+}
+
+.document-flow-tab .order-breakdown-row:hover {
+  background: #e5edf3;
+}
+
+/* Status pills */
+.document-flow-tab .orange-pill {
+  background-color: #ffe9d2;
+  color: #fe9526;
+}
+
+.document-flow-tab .green-pill {
+  background-color: #04ae1f;
+  color: #ffffff;
+}
+
+.document-flow-tab .light-red-pill {
+  background-color: #e7332f1a;
+  color: #e7332f;
+}
+
+.document-flow-tab .orange-pill,
+.document-flow-tab .green-pill,
+.document-flow-tab .light-red-pill {
+  border: none;
+  padding: 2px 8px 4px 8px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+/* Empty state */
+.document-flow-tab .document-flow-empty-state {
+  min-height: 200px;
+}

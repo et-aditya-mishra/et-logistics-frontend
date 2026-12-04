@@ -3,6 +3,8 @@ import Layout from 'src/components/Layout/Layout';
 import { ACTIONS } from 'src/utils/roles/actions';
 import AccessControl from 'src/components/AccessControl';
 import Login from 'src/pages/Login';
+import VehicleTrackingList from 'src/pages/VehicleTrackingList';
+import VehicleTrackingDetailPage from 'src/pages/VehicleTrackingDetailPage';
 import StatusCode403 from 'src/pages/StatusCode/403';
 import StatusCode404 from 'src/pages/StatusCode/404';
 import Test1 from 'src/pages/Test/Test1';
@@ -28,6 +30,14 @@ export default function Router() {
         {
           path: 'test2/',
           element: <Test2 />,
+        },
+        {
+          path: 'vehicle-tracking-list/',
+          element: <VehicleTrackingList />,
+        },
+        {
+          path: 'vehicle-tracking/:vehicleTrackingNumber',
+          element: <VehicleTrackingDetailPage />,
         },
       ],
     },

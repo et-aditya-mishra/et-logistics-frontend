@@ -1,0 +1,1306 @@
+.header-vehicle-tracking-detail-page-padding {
+  padding: 0 16px;
+  white-space: nowrap;
+  overflow: visible;
+  position: relative;
+}
+.header-content-vehicle-tracking-detail-page-padding {
+  padding: 10px 0px;
+}
+.status-pill {
+  border-radius: 4px;
+  padding: 2px 6px;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: min-content;
+}
+
+.status-pill.yellow {
+  background-color: #fff1c2;
+  color: #eba611;
+  border: 1px solid #eba611;
+}
+
+.status-pill.blue {
+  background-color: #eef7fc;
+  color: #0ea5e9;
+  border: 1px solid #0ea5e9;
+}
+.status-pill.green {
+  background-color: #e6ffed;
+  color: #22c55e;
+  border: 1px solid #22c55e;
+}
+
+.status-pill.red {
+  background-color: #fee2e2;
+  color: #dc2626;
+  border: 1px solid #dc2626;
+  padding: 2px 16px;
+}
+
+.status-pill.red-none-border {
+  background-color: #fee2e2;
+  color: #dc2626;
+}
+
+.timeline-container {
+  border: 1px solid #ccc;
+  height: 100%;
+  overflow-y: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.timeline-list-container {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px 24px;
+}
+
+.timeline-title-container {
+  flex: 1;
+  min-width: 0;
+}
+
+.timeline-status-pill {
+  flex-shrink: 0;
+  margin-left: auto;
+  max-width: 45%;
+}
+.main-vehicle-tracking-detail-form-component {
+  border-radius: 4px;
+  border: 1px solid #dbdbdb;
+}
+
+.main-vehicle-tracking-detail-container {
+  height: calc(100vh - 160px);
+}
+.main-vehicle-tracking-detail-container.padding {
+  padding: 24px 16px 0px 16px;
+}
+.main-vehicle-tracking-detail-form-container {
+  height: calc(100vh - 170px);
+  padding: 0px;
+}
+.main-vehicle-tracking-detail-container-mobile {
+  height: calc(100vh - 260px);
+  padding: 0px;
+}
+
+.main-vehicle-tracking-detail-v2-container {
+  height: calc(100vh - 110px);
+}
+.main-vehicle-tracking-detail-v2-container.padding {
+  padding: 24px 16px 0px 16px;
+}
+.main-vehicle-tracking-detail-v2-form-container {
+  height: calc(100vh - 170px);
+  padding: 0px;
+}
+.main-vehicle-tracking-detail-v2-container-mobile {
+  height: calc(100vh - 260px);
+  padding: 0px;
+}
+
+.timeline-header {
+  background-color: #fafafa;
+  padding: 8px 16px;
+  border-bottom: 1px solid #dbdbdb;
+}
+
+.timeline-header-v2 {
+  padding: 7px 14px;
+  border-bottom: 1px solid #dbdbdb;
+}
+
+.timeline-header-mobile {
+  padding: 8px 16px;
+}
+
+.large-checkbox {
+  transform: scale(1.5);
+  margin-right: 8px;
+}
+/*  */
+.timeline-progress {
+  color: #000;
+  font-size: 14px;
+  display: flex;
+  align-items: flex-start;
+  position: relative;
+  max-height: 100px;
+}
+
+.timeline-progress.is-complete::after,
+.timeline-progress:not(:last-child)::after {
+  border: 1px dashed #e3e3e3;
+  background: #fff;
+}
+
+.timeline-progress::before {
+  content: '';
+  height: 10px;
+  width: 10px;
+  min-width: 10px;
+  border: 2px solid #e7ebe8;
+  background: #e7ebe8;
+  border-radius: 50%;
+  position: relative;
+  z-index: 1;
+  margin-right: 10px;
+  margin-top: 4px;
+}
+
+.timeline-progress::after {
+  content: '';
+  position: absolute;
+  top: 16px;
+  left: 4px;
+  width: 1px;
+  height: calc(100% - 8px);
+  background: #e7ebe8;
+  z-index: 0;
+}
+
+.timeline-progress:last-child::after {
+  display: none;
+}
+
+.timeline-progress.is-complete::before {
+  background: #0e3455;
+  border-color: #0e3455;
+}
+
+.timeline-progress.is-complete::after {
+  background: #0e3455;
+  border: 1px solid #0e3455;
+}
+
+/* Current stage: ring with a dot in the centre, both in the tenant theme colour
+   (--timeline-current-color is set on the list). The parent class keeps it
+   above `.timeline-progress:first-child::before` */
+.timeline-list-container .timeline-progress.is-current::before {
+  background: radial-gradient(
+    circle at center,
+    var(--timeline-current-color, #0e3455) 1px,
+    #fff 2.5px
+  );
+  border-color: var(--timeline-current-color, #0e3455);
+}
+
+.timeline-progress.is-skipped::before {
+  background: #e7ebe8;
+  border-color: #e7ebe8;
+}
+
+.timeline-progress.is-skipped::after {
+  border: 1px dashed #e3e3e3;
+  background: #fff;
+}
+
+/* Underline under the name of the stage currently opened on the page */
+.timeline-selected-name {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: grey;
+  text-underline-offset: 2px;
+}
+
+/*  */
+
+.timeline-content {
+  flex: 1;
+}
+
+.timeline-entry {
+  font-size: 13px;
+  color: #666;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.timeline-entry .icon {
+  color: #2c7be5;
+  font-size: 14px;
+}
+
+.timeline-exit .icon {
+  color: #aaa;
+}
+
+.timeline-stage-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.timeline-duration {
+  color: #1890ff;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.timeline-image-icon {
+  margin-left: 8px;
+  font-size: 16px;
+  color: #555;
+}
+
+.move-stage-section-container {
+  display: flex;
+  flex-direction: column;
+  border-radius: 4px;
+  padding: 16px 16px;
+  margin-left: 8px;
+  border: 1px solid #ddd;
+}
+
+.tracking-data-section-container {
+  display: flex;
+  flex-direction: column;
+  width: calc(100% - 8px);
+  height: 100%;
+  margin-left: 8px;
+  padding-bottom: 16px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  overflow: hidden;
+}
+
+.tracking-data-section-container-v2 {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  border-right: 1px solid #ccc;
+  overflow: hidden;
+  border-bottom: 1px solid #ccc;
+}
+
+.tab-view-bg-details {
+  background-color: #f5f5f5;
+  z-index: 1;
+}
+
+.tracking-data-section-container-mobile {
+  display: flex;
+  flex-direction: column;
+  width: 100vw;
+  height: calc(100% - 16px);
+}
+
+.live-screen-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
+.live-screen-stage-panel {
+  background: #fff;
+  border-radius: 4px;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: calc(100vh - 260px);
+  padding: 8px;
+}
+
+.live-screen-panel-header {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+.live-screen-camera-section {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.live-screen-camera-grid {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - 14px) / 2);
+  grid-template-rows: 260px;
+  gap: 14px;
+  overflow-x: auto;
+  overflow-y: hidden;
+  flex: 1;
+  min-width: 0;
+  scrollbar-width: none;
+}
+
+.live-screen-camera-grid::-webkit-scrollbar {
+  display: none;
+}
+
+.live-screen-camera-scroll-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 4px;
+  border: 1px solid #d8d8d8;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+  flex-shrink: 0;
+}
+
+.live-screen-camera-scroll-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.live-screen-camera-scroll-btn:hover:not(:disabled) {
+  border-color: #b8b8b8;
+}
+
+.live-screen-camera-tile {
+  position: relative;
+  border: 1px solid #d8d8d8;
+  border-radius: 4px;
+  padding: 0;
+  height: 260px;
+  overflow: hidden;
+  background: transparent;
+  cursor: pointer;
+}
+
+.live-screen-camera-tile.expanded {
+  width: 100%;
+  height: calc(100vh - 200px);
+  border: none;
+}
+
+.live-screen-camera-media {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  background: transparent;
+}
+
+.live-screen-camera-media::-webkit-media-controls,
+.live-screen-camera-media::-webkit-media-controls-panel,
+.live-screen-camera-media::-webkit-media-controls-play-button,
+.live-screen-camera-media::-webkit-media-controls-start-playback-button {
+  display: none !important;
+  -webkit-appearance: none;
+}
+
+.live-screen-camera-expand-icon {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 28px;
+  height: 28px;
+  border-radius: 4px;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+  pointer-events: auto;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.live-screen-camera-tile:hover .live-screen-camera-expand-icon {
+  opacity: 1;
+}
+
+.live-screen-empty {
+  grid-column: 1 / -1;
+  border: 1px dashed #d8d8d8;
+  border-radius: 4px;
+  min-height: 160px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  text-align: center;
+}
+
+.live-screen-segment {
+  border: 1px solid #d8d8d8;
+  border-radius: 4px;
+  background: #fff;
+  color: #1f1f1f;
+  padding: 8px 12px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.live-screen-segment[class*='theme-background-'] {
+  color: #fff;
+}
+
+.live-screen-field-pill {
+  border-radius: 4px;
+  color: #fff;
+  display: inline-flex;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+  padding: 10px 14px;
+}
+
+.live-screen-selected-bridge {
+  border: 1px solid #d8d8d8;
+  border-radius: 4px;
+  color: #333;
+  display: inline-flex;
+  min-height: 38px;
+  padding: 8px 12px;
+}
+
+.live-screen-weight-readout {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 10px;
+  line-height: 1;
+  color: #000;
+  margin-top: 6px;
+}
+
+.live-screen-weight-readout span:first-child {
+  font-size: 60px;
+  font-weight: 500;
+}
+
+.live-screen-weight-readout span:last-child {
+  font-size: 30px;
+  font-weight: 500;
+  color: #9f9f9f;
+}
+
+.live-screen-scale-track {
+  display: grid;
+  grid-template-columns: repeat(80, 1fr);
+  gap: 2px;
+  height: 92px;
+  align-items: center;
+  position: relative;
+}
+
+.live-screen-scale-track span {
+  height: 72px;
+  width: 4px;
+  border-radius: 8px;
+  background: #e4e4e4;
+}
+
+.live-screen-scale-track span:nth-child(5n) {
+  height: 92px;
+  width: 4px;
+}
+
+.live-screen-scale-track span:nth-child(40) {
+  width: 4px;
+  height: 92px;
+  background: #000;
+  border-radius: 8px;
+}
+
+.live-screen-serial-data {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  border-top: 1px solid #eee;
+  padding-top: 12px;
+  word-break: break-all;
+}
+
+.live-screen-footer {
+  align-items: flex-end;
+  display: flex;
+  gap: 24px;
+  justify-content: space-between;
+  margin-top: auto;
+}
+
+.live-screen-bridge-section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 520px;
+  min-width: 280px;
+  width: 38%;
+}
+
+.live-screen-bridge-select {
+  width: 100%;
+}
+
+.live-screen-connect-section {
+  align-items: center;
+  display: flex;
+  flex-shrink: 0;
+  gap: 12px;
+  margin-left: auto;
+}
+
+.live-screen-action-section {
+  align-items: center;
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+}
+
+.live-screen-status-message {
+  display: block;
+  text-align: right;
+}
+
+.live-screen-serial-error {
+  display: block;
+  margin-top: 6px;
+}
+
+.live-screen-camera-modal .modal-dialog {
+  max-width: min(86vw, 1000px);
+}
+
+.live-screen-camera-modal-body {
+  position: relative;
+  padding: 30px 40px;
+  background: #4a4a4a;
+}
+
+.live-screen-camera-close {
+  position: absolute;
+  top: 22px;
+  right: 22px;
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 4px;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 3;
+}
+
+.live-screen-section-heading {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.live-screen-weight-bridge-heading {
+  margin-top: 16px;
+}
+
+.live-screen-weight-bridge-heading .live-screen-bridge-section {
+  gap: 0;
+  max-width: 280px;
+  min-width: 220px;
+  width: auto;
+}
+
+.live-screen-section-heading {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.live-screen-weight-bridge-heading {
+  margin-top: 16px;
+}
+
+.live-screen-bridge-heading-right {
+  align-items: center;
+  display: flex;
+  gap: 10px;
+}
+
+.live-screen-weight-bridge-heading .live-screen-bridge-section {
+  gap: 0;
+  max-width: 280px;
+  min-width: 220px;
+  width: auto;
+}
+
+.live-screen-comport-pill {
+  background: #f4f6f8;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  color: #555;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 10px;
+  white-space: nowrap;
+}
+
+.live-screen-change-port-btn {
+  background: none;
+  border: none;
+  color: #0e3455;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 4px;
+  text-decoration: underline;
+}
+
+.live-screen-comport-picker {
+  align-items: center;
+  border: 1px dashed #d8d8d8;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  justify-content: center;
+  min-height: 160px;
+  padding: 24px;
+  text-align: center;
+}
+
+.live-screen-select-comport-btn {
+  background: #0e3455;
+  border: none;
+  border-radius: 4px;
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 8px 20px;
+}
+
+.live-screen-select-comport-btn:hover {
+  background: #0a2740;
+}
+
+@media (max-width: 600px) {
+  .live-screen-camera-grid {
+    grid-template-columns: 1fr;
+    max-height: 420px;
+  }
+
+  .live-screen-camera-tile {
+    height: 180px;
+  }
+
+  .live-screen-scale-track {
+    max-width: 320px;
+  }
+
+  .live-screen-serial-data {
+    flex-direction: column;
+  }
+
+  .live-screen-stage-panel {
+    min-height: auto;
+  }
+
+  .live-screen-footer {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .live-screen-bridge-section {
+    max-width: none;
+    width: 100%;
+  }
+
+  .live-screen-connect-section {
+    justify-content: flex-start;
+    margin-left: 0;
+  }
+
+  .live-screen-action-section {
+    justify-content: flex-start;
+  }
+
+  .live-screen-weight-readout span:first-child {
+    font-size: 50px;
+  }
+
+  .live-screen-weight-readout span:last-child {
+    font-size: 28px;
+  }
+}
+.vehicle-tracking-detail-tab-title-section {
+  width: 100%;
+}
+.vehicle-tracking-detail-tab-title-section .tab-title {
+  padding: 6px 12px;
+}
+
+.tab-common.vehicle-tracking-detail-tab {
+  white-space: nowrap;
+}
+
+.vehicle-tracking-detail-tab-container {
+  flex: 1;
+  height: 100%;
+}
+
+.section-title {
+  padding-bottom: 16px;
+  padding-top: 16px;
+}
+
+.table-fixed-container {
+  border: 1px solid #dbdbdb;
+  border-radius: 4px;
+  overflow-x: auto;
+  background-color: #fff;
+}
+
+.table-scrollable-container {
+  max-height: 60vh;
+  overflow-y: auto;
+}
+
+.standard-table-fixed-container {
+  overflow-x: auto;
+  background-color: #fff;
+}
+
+.custom-vehicle-tracking-table {
+  min-width: 100%;
+  display: grid;
+}
+
+.custom-vehicle-tracking-table thead,
+.custom-vehicle-tracking-table tbody,
+.custom-vehicle-tracking-table tr {
+  display: contents;
+}
+.custom-vehicle-tracking-table th {
+  text-align: left;
+  position: relative;
+}
+.custom-vehicle-tracking-table td {
+  text-align: left;
+}
+.custom-vehicle-tracking-table th,
+.custom-vehicle-tracking-table td {
+  white-space: nowrap;
+  overflow: hidden;
+  border: none;
+  padding: 12px 16px;
+}
+.custom-vehicle-tracking-table tr td {
+  border-bottom: 1px solid #dbdbdb;
+}
+
+.padding-bottom-10 {
+  padding-bottom: 10px;
+}
+.padding-bottom-13 {
+  padding-bottom: 13px;
+}
+
+.padding-left-right {
+  padding-left: 12px;
+  padding-right: 12px;
+}
+
+.padding-bottom-top {
+  padding-bottom: 10px;
+  padding-top: 10px;
+}
+
+.div-flex-column-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.vehicle-tracking-detail-move-stage-btn {
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 4px 8px;
+}
+
+.target-vs-actual-history-section {
+  gap: 14px;
+  margin-top: 18px;
+  padding-top: 0;
+}
+
+.target-vs-actual-history-pill {
+  align-items: center;
+  background-color: #e9eef2;
+  border-radius: 4px;
+  color: #0e3455;
+  display: inline-flex;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1;
+  padding: 6px 12px;
+  width: fit-content;
+}
+
+.target-vs-actual-history-timeline {
+  border-left: 1px solid #d6dde3;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  margin-left: 8px;
+  padding-left: 22px;
+}
+
+.target-vs-actual-history-item {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  position: relative;
+}
+
+.target-vs-actual-history-item::before {
+  background-color: #0e3455;
+  border-radius: 50%;
+  content: '';
+  height: 12px;
+  left: -29px;
+  position: absolute;
+  top: 4px;
+  width: 12px;
+}
+
+.target-vs-actual-history-card {
+  border: 1px solid #edf0f2;
+  border-radius: 4px;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.08);
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(3, minmax(120px, 1fr));
+  padding: 16px 22px;
+}
+
+.target-vs-actual-history-card-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.target-vs-actual-history-card-cell span {
+  overflow-wrap: anywhere;
+}
+
+.target-vs-actual-history-empty {
+  border: 1px solid #edf0f2;
+  border-radius: 4px;
+  color: #727374;
+  padding: 14px 16px;
+}
+
+.vehicle-tracking-detail-move-stage-btn-disable {
+  background-color: #dbdbdb;
+  border-radius: 4px;
+  padding: 4px 12px;
+  border: none;
+}
+.vehicle-tracking-detail-add-vehcile-data-btn {
+  background-color: #fff;
+  border-radius: 4px;
+  padding: 2px 12px;
+}
+.vehicle-tracking-detail-unhold-btn {
+  background-color: #fff;
+  border: 1px solid;
+  border-radius: 5px;
+  padding: 0;
+  overflow: hidden;
+}
+
+.vehicle-tracking-detail-unhold-btn .border-right {
+  display: flex;
+  align-items: center;
+  padding: 2px 12px;
+  border-right: 1px solid;
+}
+
+.vehicle-tracking-detail-unhold-btn svg {
+  margin: 0 8px;
+}
+
+.vehicle-tracking-share-url-btn {
+  min-height: 30px;
+  white-space: nowrap;
+  background: #dfdfdf;
+}
+
+.vehicle-data-form-submit-btn {
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 2px 12px;
+}
+.vehicle-data-add-button-container {
+  height: 70%;
+  flex-direction: column;
+}
+
+.vehicle-data-add-btn {
+  border-radius: 4px;
+  padding: 6px 16px;
+}
+
+.vehicle-weight-analysis-card {
+  border: 1px solid #dbdbdb;
+  border-radius: 4px;
+  padding: 64px 38px 38px;
+}
+
+.vehicle-weight-analysis-card.variance {
+  display: flex;
+  flex-direction: column;
+  row-gap: 58px;
+}
+
+.vehicle-weight-analysis-track {
+  height: 44px;
+  position: relative;
+}
+
+.vehicle-weight-analysis-bar-row {
+  align-items: center;
+  display: flex;
+  position: absolute;
+  width: 100%;
+}
+
+.vehicle-weight-analysis-bar {
+  align-items: center;
+  background-color: #edf1f4;
+  border: 1px solid #0e3455;
+  border-radius: 2px;
+  display: flex;
+  height: 24px;
+  line-height: 20px;
+  min-width: 0;
+  padding: 0 8px;
+}
+
+.vehicle-weight-analysis-bar.load {
+  margin-left: 6px;
+}
+
+.vehicle-weight-analysis-planned-marker,
+.vehicle-weight-analysis-actual-marker {
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  top: -28px;
+  z-index: 1;
+}
+
+.vehicle-weight-analysis-planned-marker {
+  align-items: flex-end;
+  transform: translateX(calc(-100% + 4px));
+}
+
+.vehicle-weight-analysis-planned-marker.shortage {
+  align-items: flex-start;
+  transform: translateX(-4px);
+}
+
+.vehicle-weight-analysis-planned-marker.shortage::after {
+  align-self: flex-start;
+}
+
+.vehicle-weight-analysis-planned-marker::after {
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 7px solid #0e3455;
+  content: '';
+  height: 0;
+  width: 0;
+}
+
+.vehicle-weight-analysis-actual-marker {
+  align-items: center;
+  color: #dc2626;
+  transform: translateX(0%);
+}
+
+.vehicle-weight-analysis-actual-marker > span:first-child {
+  align-self: center;
+  white-space: nowrap;
+}
+
+.vehicle-weight-analysis-actual-marker.excess > span:first-child {
+  transform: translateX(50%);
+}
+
+.vehicle-weight-analysis-actual-marker.shortage > span:first-child {
+  transform: translateX(-50%);
+}
+
+.vehicle-weight-analysis-actual-marker::after {
+  border-left: 4px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 7px solid #dc2626;
+  content: '';
+  height: 0;
+  order: 2;
+  width: 0;
+}
+
+.vehicle-weight-analysis-dashed-pill {
+  border: 1px dashed #dc2626;
+  background-color: #dc26261a;
+  border-radius: 4px;
+  height: 24px;
+  order: 3;
+}
+
+.vehicle-weight-analysis-planned-marker.planned-tare {
+  left: var(--planned-tare-left);
+}
+
+.vehicle-weight-analysis-planned-marker.planned-gross {
+  left: var(--planned-gross-left);
+}
+
+.planned-tare-icon,
+.planned-gross-icon {
+  position: absolute;
+  top: 28px;
+  transform: translateX(-50%);
+}
+
+.planned-tare-icon {
+  left: var(--planned-tare-left);
+}
+
+.planned-gross-icon {
+  left: var(--planned-gross-left);
+}
+
+.vehicle-weight-analysis-row-icon {
+  left: var(--analysis-planned-left);
+  position: absolute;
+  top: 28px;
+  transform: translateX(-50%);
+}
+
+.vehicle-weight-analysis-track.variance .vehicle-weight-analysis-bar {
+  width: var(--analysis-bar-width);
+}
+
+.vehicle-weight-analysis-track.variance
+  .vehicle-weight-analysis-planned-marker {
+  left: var(--analysis-planned-left);
+}
+
+.right-padding-16 {
+  padding-right: 16px;
+}
+
+.form-line-item-container {
+  display: flex;
+  flex-direction: column;
+  padding: 0px 16px 10px 16px;
+  row-gap: 10px;
+}
+
+.form-line-item-container.top-padding {
+  padding: 10px 16px 10px 16px;
+}
+
+.timeline-section-mobile {
+  padding: 16px 16px 8px 24px;
+}
+input[type='checkbox'] {
+  vertical-align: middle;
+}
+
+.quality-check-log-height {
+  height: calc(100vh - 320px);
+}
+
+.update-vehicle-tracking-detail {
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 10px 12px;
+}
+
+.changed-log-container {
+  height: calc(100vh - 110px);
+  padding: 15px;
+  overflow-y: auto;
+}
+
+@media (max-width: 600px) {
+  .changed-log-container {
+    height: calc(100vh - 200px);
+    padding: 12px;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .target-vs-actual-history-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+.change-log-item-bottom-padding {
+  padding-bottom: 10px;
+}
+
+.status-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  margin-top: 6px;
+}
+
+.dot-green {
+  background-color: #27ae60;
+}
+
+.dot-red {
+  background-color: #e74c3c;
+}
+.shimmer-wave {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate; /* Ensures text stays stacked sharply above the background effect */
+}
+
+.shimmer-wave::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -150%; /* Starts well outside the left edge of the button */
+  width: 400%; /* Wide enough to accommodate the angled slope */
+  height: 100%;
+
+  /* Creates the diagonal \\ effect: transparent -> soft wave -> transparent */
+  background: linear-gradient(
+    60deg,
+    rgba(255, 255, 255, 0) 15%,
+    rgba(255, 255, 255, 0.5) 20%,
+    rgba(255, 255, 255, 0) 25%,
+    rgba(255, 255, 255, 0) 25%,
+    rgba(255, 255, 255, 0.5) 27%,
+    rgba(255, 255, 255, 0) 30%
+  );
+
+  pointer-events: none;
+  animation: slide-shimmer 5s infinite linear;
+}
+
+.shimmer-wave > * {
+  position: relative;
+  z-index: 1;
+}
+
+@keyframes slide-shimmer {
+  0% {
+    left: -150%;
+  }
+  50% {
+    left: 100%; /* Sweeps completely past the right edge */
+  }
+  100% {
+    left: 100%; /* Pauses briefly at the end of the loop before restarting */
+  }
+}
+
+.timeline-list-container::-webkit-scrollbar {
+  display: none;
+}
+
+.status-dropdown-item {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  padding: 6px 10px;
+}
+
+.status-dropdown-item:hover {
+  background: #f2f4f7;
+}
+
+.status-dropdown-container {
+  position: absolute;
+  background-color: #ffffff;
+  border-radius: 4px;
+  z-index: 2;
+  right: 0;
+  top: 35px;
+  border: 1px solid #dbdbdb;
+  min-width: 160px;
+  max-width: 240px;
+  width: max-content;
+  max-height: 60vh;
+  padding: 4px;
+  overflow-y: auto;
+}
+
+.status-dropdown-container-left {
+  left: 0;
+  right: auto;
+}
+
+.status-active {
+  background-color: #e5edf3;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.status-active::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0px;
+  bottom: 0px;
+  width: 2px;
+  border-radius: 4px;
+  background-color: var(--status-color);
+}
+
+.vehicle-tracking-status-dot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  min-width: 6px;
+  border-radius: 50%;
+}
+
+.status-dropdown-item.status-disabled {
+  color: #9f9f9f;
+  cursor: not-allowed;
+}
+
+.status-dropdown-item.status-disabled:hover {
+  background: transparent;
+}
+
+.timeline-timestamps {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 6px;
+  margin-left: auto;
+  text-align: right;
+}
+
+.timeline-timestamp-divider {
+  color: #c4c4c4;
+}

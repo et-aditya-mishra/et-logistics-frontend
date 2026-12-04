@@ -1,0 +1,15 @@
+<svg
+  width='21px'
+  height='21px'
+  viewBox="0 0 22 22"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+>
+  <path
+    d="M3.43902 14.1707L1 21L7.82927 18.561M3.43902 14.1707L7.82927 18.561M3.43902 14.1707L13.1951 4.41463M7.82927 18.561L17.5854 8.80488M17.5854 8.80488L21 5.39024L16.6098 1L13.1951 4.41463M17.5854 8.80488L13.1951 4.41463"
+    stroke="currentColor"
+    strokeWidth="2"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+  />
+</svg>
