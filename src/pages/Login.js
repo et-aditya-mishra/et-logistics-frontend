@@ -32,7 +32,7 @@ export default function Login() {
     const userdata = {
       identifier: data.get('identifier'),
       password: data.get('password'),
-      product_name: 'logistics',
+      product_name: 'VMS',
     };
 
     if (userdata.identifier !== '' && userdata.password !== '') {
@@ -73,7 +73,7 @@ export default function Login() {
             <div className="left-content">
               <div className="heading-title login-flex-column">
                 <span>Helping Streamline and</span>
-                <span> Optimise logistics operations</span>
+                <span> Optimise VMS operations</span>
               </div>
               <div className="heading-body">
                 <DesktopWindowsOutlined className="bullet-icon" />
@@ -174,7 +174,7 @@ export default function Login() {
         onHide={() => setShowSubscriptionError(false)}
       >
         <Alert severity="error">
-          Logistics subscription is not enabled for this tenant.
+          VMS subscription is not enabled for this tenant.
         </Alert>
       </Modal>
     </>
